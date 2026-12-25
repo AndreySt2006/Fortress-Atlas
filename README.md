@@ -108,6 +108,6 @@ If the database is unavailable, the fortress endpoints fall back to built-in sam
 
 ## Roadmap
 
-- [ ] Automated tests (pytest, FastAPI TestClient, PostGIS)
-- [ ] CI with GitHub Actions
+- [x] Automated tests (pytest, FastAPI TestClient, PostGIS)
+- [x] CI with GitHub Actions
 - [ ] Docker Compose for the full stack
