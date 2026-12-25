@@ -1,5 +1,6 @@
 # Fortress Atlas
 ![CI](https://github.com/AndreySt2006/Fortress-Atlas/actions/workflows/ci.yml/badge.svg)
+
 An interactive map and historical reference of Russian kremlins (fortresses). Data is collected from Wikidata,
 stored in PostgreSQL/PostGIS and served through a FastAPI backend to a React + MapLibre frontend.
 
