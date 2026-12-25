@@ -21,7 +21,7 @@ sys.path.insert(0, str(project_backend_dir))
 
 # Import metadata from models for 'autogenerate'
 try:
-    from app.models import Base as ModelsBase
+    from api.models import Base as ModelsBase
 
     target_metadata = ModelsBase.metadata
 except Exception:
@@ -29,7 +29,7 @@ except Exception:
 
 # Prefer DATABASE_URL from api.database if available
 try:
-    from app.database import DATABASE_URL as APP_DATABASE_URL
+    from api.database import DATABASE_URL as APP_DATABASE_URL
 
     if APP_DATABASE_URL:
         config.set_main_option("sqlalchemy.url", APP_DATABASE_URL)
